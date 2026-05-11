@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Planos para o futuro</title>
+</head>
+
+<body>
+
+    <h1>Planos para o futuro</h1>
+
+    <h2>Objetivos profissionais</h2>
+
+    <p>
+        Meu objetivo profissional é atuar na área de tecnologia,
+        especialmente com desenvolvimento de software e criação de sites e sistemas.
+    </p>
+
+    <p>
+        Quero continuar estudando para me tornar um profissional qualificado
+        e conseguir boas oportunidades no mercado de trabalho.
+    </p>
+
+    <h2>Objetivos pessoais</h2>
+
+    <p>
+        No lado pessoal, quero alcançar independência financeira,
+        ter estabilidade e poder ajudar minha família.
+    </p>
+
+    <p>
+        Também desejo continuar evoluindo como pessoa,
+        aprendendo novas habilidades e vivendo novas experiências.
+    </p>
+
+    <h2>Mensagem final</h2>
+
+    <p>
+        Acredito que com dedicação, foco e disciplina é possível alcançar qualquer objetivo.
+        Estou determinado a construir um futuro melhor para mim.
+    </p>
+
+</body>
+
+</html>

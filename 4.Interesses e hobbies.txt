@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Interesses e hobbies</title>
+</head>
+
+<body>
+
+    <h1>Interesses e hobbies</h1>
+
+    <h2>Tecnologia</h2>
+
+    <p>
+        Tenho muito interesse por tecnologia e gosto de aprender sobre programação,
+        desenvolvimento de sites e como a internet funciona.
+    </p>
+
+    <h2>Atividades que gosto</h2>
+
+    <p>
+        No meu tempo livre gosto de ir à academia, pois me ajuda a manter disciplina
+        e cuidar da saúde.
+    </p>
+
+    <p>
+        Também gosto de jogar videogame, pois é uma forma de diversão e relaxamento
+        depois dos estudos.
+    </p>
+
+    <h2>Coisas que gostaria de aprender</h2>
+
+    <p>
+        No futuro, gostaria de aprender mais sobre desenvolvimento de sistemas,
+        inteligência artificial e criação de aplicativos e jogos.
+    </p>
+
+</body>
+
+</html>

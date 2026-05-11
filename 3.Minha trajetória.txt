@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Minha trajetória</title>
+</head>
+
+<body>
+
+    <h1>Minha trajetória</h1>
+
+    <h2>Infância</h2>
+
+    <p>
+        Cresci em São Paulo e tive uma infância tranquila, cercado pela minha família
+        e por pessoas importantes na minha vida. Desde pequeno sempre fui curioso
+        e interessado em aprender coisas novas.
+    </p>
+
+    <p>
+        Uma das minhas primeiras grandes curiosidades foi pela tecnologia.
+        Desde cedo tive contato com computadores e internet, o que despertou
+        meu interesse pelo mundo digital.
+    </p>
+
+    <h2>Educação</h2>
+
+    <p>
+        Durante minha vida escolar procurei sempre me dedicar aos estudos
+        e desenvolver novas habilidades. Ao longo do tempo fui descobrindo
+        maior interesse por áreas relacionadas à tecnologia.
+    </p>
+
+    <p>
+        Atualmente continuo estudando e buscando aprender mais sobre programação,
+        desenvolvimento web e outras áreas que podem contribuir para meu crescimento profissional.
+    </p>
+
+    <h2>Momentos importantes</h2>
+
+    <p>
+        Um dos momentos mais importantes da minha trajetória foi começar
+        a estudar tecnologia de forma mais séria, entendendo que essa pode ser
+        uma área importante para meu futuro profissional.
+    </p>
+
+    <p>
+        Outro momento marcante tem sido meu desenvolvimento pessoal,
+        aprendendo a ter mais disciplina, foco e dedicação para alcançar meus objetivos.
+    </p>
+
+</body>
+
+</html>

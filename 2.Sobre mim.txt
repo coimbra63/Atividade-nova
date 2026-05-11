@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Sobre mim</title>
+</head>
+
+<body>
+
+    <h1>Sobre mim</h1>
+
+    <h2>Quem sou eu</h2>
+
+    <p>
+        Meu nome é Carlos Coimbra, moro em São Paulo e sou estudante.
+        Tenho grande interesse pela área de tecnologia e gosto de aprender
+        sobre programação, internet e desenvolvimento web.
+    </p>
+
+    <p>
+        Atualmente dedico boa parte do meu tempo aos estudos e ao desenvolvimento
+        das minhas habilidades pessoais e profissionais.
+        Estou sempre buscando evoluir e adquirir novos conhecimentos.
+    </p>
+
+    <h2>Minha personalidade</h2>
+
+    <p>
+        Sou uma pessoa determinada, curiosa e esforçada.
+        Gosto de enfrentar desafios e aprender com novas experiências.
+    </p>
+
+    <p>
+        Valorizo muito respeito, honestidade, responsabilidade e dedicação.
+        Acredito que o esforço e a disciplina são importantes para alcançar objetivos.
+    </p>
+
+    <h2>O que gosto de fazer</h2>
+
+    <p>
+        No meu tempo livre gosto de ouvir música, navegar na internet
+        e aprender mais sobre tecnologia e programação.
+    </p>
+
+    <p>
+        Também gosto de ir à academia, jogar videogame e passar tempo
+        com amigos e família em momentos de lazer e diversão.
+    </p>
+
+</body>
+
+</html>

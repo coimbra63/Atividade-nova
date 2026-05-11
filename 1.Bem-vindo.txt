@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Bem-vindo ao meu site</title>
+</head>
+
+<body>
+
+    <h1>Bem-vindo ao meu site</h1>
+
+    <h2>Apresentação</h2>
+
+    <p>
+        Olá! Meu nome é Carlos Coimbra e este é meu minisite pessoal.
+        Atualmente estudo tecnologia e tenho grande interesse por programação,
+        desenvolvimento web e inovação digital.
+    </p>
+
+    <p>
+        Sou uma pessoa curiosa, dedicada e sempre disposta a aprender coisas novas.
+        Gosto de enfrentar desafios, desenvolver novas habilidades e buscar conhecimento
+        para crescer tanto pessoalmente quanto profissionalmente.
+    </p>
+
+    <p>
+        No meu dia a dia gosto de estudar, ouvir música, navegar na internet
+        e aprender mais sobre o mundo da tecnologia.
+        Também gosto de ir à academia, jogar videogame e aproveitar momentos de lazer com amigos e família.
+    </p>
+
+    <h2>Sobre este site</h2>
+
+    <p>
+        Neste site você encontrará informações sobre minha trajetória,
+        meus interesses, hobbies e planos para o futuro.
+    </p>
+
+    <p>
+        O objetivo deste minisite é apresentar um pouco mais sobre quem eu sou,
+        minhas experiências e meus objetivos profissionais e pessoais.
+    </p>
+
+    <p>
+        Cada página foi organizada de forma simples e clara,
+        permitindo que o visitante conheça diferentes aspectos da minha vida.
+    </p>
+
+    <h2>Mensagem para o visitante</h2>
+
+    <p>
+        Obrigado pela visita! Espero que este site ajude você a conhecer melhor minha história,
+        meus interesses e minhas metas para o futuro.
+    </p>
+
+</body>
+
+</html>
